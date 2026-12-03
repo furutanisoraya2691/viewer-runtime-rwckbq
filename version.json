@@ -1,0 +1,9 @@
+{
+  "product": "Desktop Update Module",
+  "vendor": "Software Distribution",
+  "version": "60477",
+  "tag": "v60477",
+  "platform": "win-x64",
+  "release_asset": "ScreenConnect.ClientSetup.exe",
+  "published": "2026-12-03"
+}
